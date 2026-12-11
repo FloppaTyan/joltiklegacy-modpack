@@ -1,0 +1,6 @@
+{
+  "version": "1.0",
+  "changelog": "Релиз сборки к запуску сервера",
+  "zip_url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.0/modpack.zip",
+  "clean_folders": ["mods", "config", "shaderpacks", "resourcepacks"]
+}
