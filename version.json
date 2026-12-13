@@ -13,38 +13,28 @@
     "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/JoltikUpdater.exe"
   },
   "remove": [
-    "sodium-fabric-0.8.15+mc1.21.1.jar"
+    "mods/sodium-fabric-*.jar"
   ],
   "files": [
     {
-      "path": "mods/fragmentum-5.6.0+1.21.1-fabric.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/fragmentum-5.6.0.1.21.1-fabric.jar",
-      "sha256": "4337a02dcc89bc5562146fe68e3ba7304f3e61758f910a756c10cafd66fe997a"
-    },
-    {
       "path": "mods/gliders-1.21.1-fabric-1.1.8.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/gliders-1.21.1-fabric-1.1.8.jar",
-      "sha256": "429a19bf2d01b17bc7f71f88577b537b40c700a90866a8c77757f82e71d9f829"
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/gliders-1.21.1-fabric-1.1.8.jar"
     },
     {
       "path": "mods/immersive_melodies-fabric-0.8.6+1.21.1.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/immersive_melodies-fabric-0.8.6.1.21.1.jar",
-      "sha256": "82528f4288452d298ea66a991f5f27dba2656f3848b6dc513d5e125e9429cd19"
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/immersive_melodies-fabric-0.8.6+1.21.1.jar"
     },
     {
       "path": "mods/obscure_tooltips-fabric-1.21.1-4.2.5.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/obscure_tooltips-fabric-1.21.1-4.2.5.jar",
-      "sha256": "48670c1507e100744cc22b7b02eaac154de5288dbed21375b3d2ff2635ee45f9"
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/obscure_tooltips-fabric-1.21.1-4.2.5.jar"
     },
     {
       "path": "mods/sodium-fabric-0.8.12+mc1.21.1.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/sodium-fabric-0.8.12.mc1.21.1.jar",
-      "sha256": "9ad11a616d1ca759867de8a5bbafcde5ab50b68dbd674110c7b90aeea251b793"
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/sodium-fabric-0.8.12+mc1.21.1.jar"
     },
     {
       "path": "mods/Stfu-2.9.1-1.21.1.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/Stfu-2.9.1-1.21.1.jar",
-      "sha256": "8c9306429c1a37fd02e4c26692656880891e248e0e7e48ea0cf64720c7e7ffe5"
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/Stfu-2.9.1-1.21.1.jar"
     }
   ]
 }
