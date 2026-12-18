@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "changelog": "Фикс Sodium для аксессуаров, добавлены глайдеры, мелодии и тултипы",
+  "version": "1.2",
+  "changelog": "Праздничное обновление: фиксы, конфиги и подготовка к ивенту",
   "base_zip_url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.0/modpack.zip",
   "clean_folders": [
     "mods",
@@ -12,29 +12,97 @@
     "version": "2.0",
     "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/JoltikUpdater.exe"
   },
-  "remove": [
-    "mods/sodium-fabric-*.jar"
-  ],
+  "remove": [],
   "files": [
     {
-      "path": "mods/gliders-1.21.1-fabric-1.1.8.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/gliders-1.21.1-fabric-1.1.8.jar"
+      "path": "mods/badgebox-fabric-1.3.0.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/badgebox-fabric-1.3.0.jar",
+      "sha256": "1c9a964eab0ed773842569d5de6d9e4b8c1aef4f99d672770290c191f33858a6"
     },
     {
-      "path": "mods/immersive_melodies-fabric-0.8.6+1.21.1.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/immersive_melodies-fabric-0.8.6+1.21.1.jar"
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa"
     },
     {
-      "path": "mods/obscure_tooltips-fabric-1.21.1-4.2.5.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/obscure_tooltips-fabric-1.21.1-4.2.5.jar"
+      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/Controlling-fabric-1.21.1-19.0.7.jar",
+      "sha256": "152fae24e4a1fccf11f27c2feddba113a81592f24f016736b5fbecf63fd69ad4"
     },
     {
-      "path": "mods/sodium-fabric-0.8.12+mc1.21.1.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/sodium-fabric-0.8.12+mc1.21.1.jar"
+      "path": "mods/eating-animation-1.21+1.9.72.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/eating-animation-1.21%2B1.9.72.jar",
+      "sha256": "0290d5c286dc10bf5d402ed7a28f17af5a06973d6a69ae73c6dcaceae79e5456"
     },
     {
-      "path": "mods/Stfu-2.9.1-1.21.1.jar",
-      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.1/Stfu-2.9.1-1.21.1.jar"
+      "path": "mods/faewulf_lib-fabric-1.21.1-1.4.0.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/faewulf_lib-fabric-1.21.1-1.4.0.jar",
+      "sha256": "fce14a125380da9a05e0fefb5307e920f003305cc6e0a4ed06c9027d44846329"
+    },
+    {
+      "path": "mods/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+      "sha256": "90cd61a052246f9e800a38af9662a42eaee8c2f88cbff4ee84238e0f761f2e2d"
+    },
+    {
+      "path": "mods/jamlib-fabric-1.3.6+1.21.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/jamlib-fabric-1.3.6%2B1.21.1.jar",
+      "sha256": "84c3a6813d6fdb0446092a477a0bfde0238ab9a49efc1ab110ae4871cc3e20da"
+    },
+    {
+      "path": "mods/Kiwi-1.21.1-Fabric-15.8.9.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/Kiwi-1.21.1-Fabric-15.8.9.jar",
+      "sha256": "bf6c7bfd66e917d2f80a88ea6298d99b084997470a6b0a4635932f08f114e177"
+    },
+    {
+      "path": "mods/language-reload-1.7.6+1.21.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/language-reload-1.7.6%2B1.21.1.jar",
+      "sha256": "6431706e6243897c8b2aa8f4de7180037ee86110a865a5d48ee1a292d604a6af"
+    },
+    {
+      "path": "mods/particle_core-0.3.3+1.21.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/particle_core-0.3.3%2B1.21.jar",
+      "sha256": "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4"
+    },
+    {
+      "path": "mods/piggyback-fabric-1.21.1-1.1.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/piggyback-fabric-1.21.1-1.1.1.jar",
+      "sha256": "334ca45fe5871ad04ee8d77e130e5faea309ca6ce71c53c8e1b94a6ce8ab3466"
+    },
+    {
+      "path": "mods/reeses-sodium-options-fabric-2.2.3+mc1.21.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/reeses-sodium-options-fabric-2.2.3%2Bmc1.21.1.jar",
+      "sha256": "6f5a2964656552da24e015b6f6e03d4baac8cfed919978785e94920f3fd0f568"
+    },
+    {
+      "path": "mods/rightclickharvest-fabric-4.7.2-1.21.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/rightclickharvest-fabric-4.7.2-1.21.1.jar",
+      "sha256": "882d6943a72b7e47f6248b7aa5e1ef08d94fcb908b28933ac00752084e013150"
+    },
+    {
+      "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/Searchables-fabric-1.21.1-1.0.2.jar",
+      "sha256": "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76"
+    },
+    {
+      "path": "mods/SnowRealMagic-1.21.1-Fabric-12.2.11.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/SnowRealMagic-1.21.1-Fabric-12.2.11.jar",
+      "sha256": "5d363a8398a650c4ae7993e6e0a3a1462350b0833d7d8beaec8ad96795302f1b"
+    },
+    {
+      "path": "mods/sodium-extra-fabric-0.9.3+mc1.21.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/sodium-extra-fabric-0.9.3%2Bmc1.21.1.jar",
+      "sha256": "c99dfbfe2fe310aa43b322f784e3d314f574f85ba1c87dc932dbfa68f349bac1"
+    },
+    {
+      "path": "mods/spuds-shops-1.21.1-1.9.0.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/spuds-shops-1.21.1-1.9.0.jar",
+      "sha256": "02af516111fafccea7ff4876e69b8869727ae8443e91becff8155d2bd80fa73f"
+    },
+    {
+      "path": "mods/WinterOverhaul-Fabric-4.0.2+1.21.1.jar",
+      "url": "https://github.com/FloppaTyan/joltiklegacy-modpack/releases/download/v1.2/WinterOverhaul-Fabric-4.0.2%2B1.21.1.jar",
+      "sha256": "00be73a42f7cbe0689a86e55eda47dff80724080d1747828cd8822bb39fabaa3"
     }
   ]
 }
